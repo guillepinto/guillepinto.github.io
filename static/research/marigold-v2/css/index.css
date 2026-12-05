@@ -291,7 +291,6 @@ body {
 
 .preview-video video {
   background: #fff;
-  border: 1px solid #e5e7e9;
 }
 
 .benchmark-table td:nth-last-child(-n + 3),
