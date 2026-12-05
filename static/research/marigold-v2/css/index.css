@@ -290,7 +290,8 @@ body {
 }
 
 .preview-video video {
-  background: #171b20;
+  background: #fff;
+  border: 1px solid #e5e7e9;
 }
 
 .benchmark-table td:nth-last-child(-n + 3),
@@ -301,8 +302,7 @@ body {
 
 @media (max-width: 660px) {
   .publication-title {
-    font-size: 2.15rem;
-    text-wrap: balance;
+    font-size: clamp(1rem, 6.3vw, 2.15rem);
   }
 
   .gallery-grid {

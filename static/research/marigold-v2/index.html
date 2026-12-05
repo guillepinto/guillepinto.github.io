@@ -16,7 +16,7 @@
         <div class="container is-max-desktop">
           <div class="columns is-centered">
             <div class="column has-text-centered">
-              <h1 class="title is-1 publication-title">Depth Thermal Completion with Generative Priors</h1>
+              <h1 class="title is-1 publication-title">Depth Thermal Completion<br />with Generative Priors</h1>
               <div class="is-size-5 publication-authors">
                 <span class="author-block"><a href="https://guillepinto.github.io/">Guillermo Pinto</a></span>
               </div>
@@ -26,18 +26,6 @@
               </div>
               <div class="column has-text-centered">
                 <div class="publication-links">
-                  <span class="link-block">
-                    <a href="#quick-preview" class="button is-normal is-rounded is-dark">
-                      <span class="icon" aria-hidden="true"><i class="fas fa-play"></i></span>
-                      <span>Quick preview</span>
-                    </a>
-                  </span>
-                  <span class="link-block">
-                    <a href="#results" class="button is-normal is-rounded is-dark">
-                      <span class="icon" aria-hidden="true"><i class="fas fa-chart-bar"></i></span>
-                      <span>Results</span>
-                    </a>
-                  </span>
                   <span class="link-block">
                     <a href="https://arxiv.org/abs/2609.08084" class="external-link button is-normal is-rounded is-dark">
                       <span class="icon" aria-hidden="true"><i class="fas fa-file-pdf"></i></span>
@@ -78,10 +66,10 @@
               <figcaption>Curved woods · Path 32</figcaption>
             </figure>
           </div>
-          <div class="depth-scale" aria-label="Shared logarithmic range scale: 3 to 200 meters">
-            <span>3 m</span><img src="./images/test-range-scale.png" width="513" height="14" alt="" /><span>200 m</span>
+          <div class="depth-scale" aria-label="Shared linear range scale: 0 to 155.9 meters">
+            <span>0 m</span><img src="./images/test-range-scale.png" width="513" height="14" alt="" /><span>155.9 m</span>
           </div>
-          <p class="media-caption">Three selected test acquisitions. Top: simulated broadband image. Bottom: Marigold V2 with 500 LiDAR points. The maps use the same logarithmic color scale throughout the page.</p>
+          <p class="media-caption">Three selected test acquisitions. Top: simulated broadband image. Bottom: Marigold V2 with 500 LiDAR points.</p>
         </div>
       </section>
 
@@ -101,10 +89,10 @@
               <source src="./images/quick-preview.mp4" type="video/mp4" />
               <a href="./images/quick-preview.mp4">Download the preview video</a>
             </video>
-          <div class="depth-scale" aria-label="Shared logarithmic range scale: 3 to 200 meters">
-            <span>3 m</span><img src="./images/test-range-scale.png" width="513" height="14" alt="" /><span>200 m</span>
+          <div class="depth-scale" aria-label="Shared linear range scale: 0 to 155.9 meters">
+            <span>0 m</span><img src="./images/test-range-scale.png" width="513" height="14" alt="" /><span>155.9 m</span>
           </div>
-            <figcaption class="media-caption">The cart advances through recorded steps on Path 19 (left) and Path 31 (right). Each column shows the broadband input, Marigold V2 with broadband, Marigold V2 with uniform gray, and linear interpolation, from top to bottom. The four rows show the same acquisition at each step.</figcaption>
+            <figcaption class="media-caption">The vehicle advances through recorded steps on Path 19 (left) and Path 31 (right). Each column shows the broadband input, Marigold V2 with broadband, Marigold V2 with uniform gray, and linear interpolation, from top to bottom. The four rows show the same acquisition at each step.</figcaption>
           </figure>
         </div>
       </section>
@@ -141,7 +129,7 @@
       <section class="section pilot-section">
         <div class="pilot-prose content">
           <h2 class="title is-3 has-text-centered">Future work</h2>
-          <blockquote>establish whether the selected bands improve depth estimates over simulated broadband image using the same LiDAR inputs and evaluation pixels for both</blockquote>
+          <blockquote>establish whether selected bands to exploit an absorption cue could improve depth estimates over simulated broadband image using the same LiDAR inputs and evaluation pixels for both</blockquote>
         </div>
       </section>
     </main>
