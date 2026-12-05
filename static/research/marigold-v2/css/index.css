@@ -201,3 +201,69 @@ body {
     cursor: not-allowed;
     pointer-events: none;
 }
+
+.benchmark-table caption {
+  caption-side: bottom;
+  color: #555;
+  padding-top: .65rem;
+  text-align: left;
+}
+
+.benchmark-table th,
+.benchmark-table td {
+  vertical-align: middle;
+}
+
+.benchmark-table th[scope="row"] {
+  font-weight: 400;
+}
+
+.content .range-example {
+  margin: 1.8rem 0;
+  text-align: left;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem 1rem;
+}
+
+.comparison-panel p {
+  margin-bottom: .3rem !important;
+  font-size: .9rem;
+}
+
+.comparison-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .25rem;
+}
+
+.range-scale {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  margin: .8rem auto .5rem;
+  font-size: .875rem;
+}
+
+.range-gradient {
+  width: min(13rem, 50%);
+  height: .55rem;
+  background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725);
+}
+
+.range-example figcaption {
+  font-style: normal;
+  font-size: .9rem;
+  margin-top: .6rem;
+}
+
+@media (max-width: 520px) {
+  .comparison-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
