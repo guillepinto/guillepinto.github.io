@@ -218,52 +218,100 @@ body {
   font-weight: 400;
 }
 
-.content .range-example {
-  margin: 1.8rem 0;
-  text-align: left;
+.pilot-status {
+  font-weight: 600;
 }
 
-.comparison-grid {
+.pilot-section {
+  padding-top: 2.3rem;
+  padding-bottom: 2.3rem;
+}
+
+.pilot-media,
+.pilot-prose {
+  margin-inline: auto;
+}
+
+.pilot-media {
+  max-width: 68rem;
+}
+
+.pilot-prose {
+  max-width: 47rem;
+}
+
+.gallery-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .9rem 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
 }
 
-.comparison-panel p {
-  margin-bottom: .3rem !important;
-  font-size: .9rem;
-}
-
-.comparison-panel img {
+.gallery-example img,
+.preview-video video {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: .25rem;
+  border-radius: .35rem;
 }
 
-.range-scale {
+.gallery-example img + img {
+  margin-top: .3rem;
+}
+
+.gallery-example figcaption {
+  text-align: center;
+  margin-top: .55rem;
+  font-weight: 600;
+  font-size: .94rem;
+}
+
+.depth-scale {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: .5rem;
-  margin: .8rem auto .5rem;
+  align-items: center;
+  gap: .55rem;
+  margin-top: 1rem;
   font-size: .875rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.range-gradient {
-  width: min(13rem, 50%);
-  height: .55rem;
-  background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725);
+.depth-scale img {
+  display: block;
+  width: min(18rem, 56%);
+  height: auto;
 }
 
-.range-example figcaption {
-  font-style: normal;
-  font-size: .9rem;
-  margin-top: .6rem;
+.media-caption {
+  margin: .7rem auto 0;
+  max-width: 52rem;
+  text-align: center;
+  color: #484848;
+  font-size: .94rem;
 }
 
-@media (max-width: 520px) {
-  .comparison-grid {
+.preview-video video {
+  background: #171b20;
+}
+
+.benchmark-table td:nth-last-child(-n + 3),
+.benchmark-table th:nth-last-child(-n + 3) {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 660px) {
+  .publication-title {
+    font-size: 2.15rem;
+    text-wrap: balance;
+  }
+
+  .gallery-grid {
     grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
+  }
+
+  .pilot-section {
+    padding-top: 1.65rem;
+    padding-bottom: 1.65rem;
   }
 }
