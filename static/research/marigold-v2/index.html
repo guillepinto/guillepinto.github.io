@@ -59,7 +59,7 @@
             <div class="column is-four-fifths">
               <h2 class="title is-3 has-text-centered">Abstract</h2>
               <div class="content">
-                <p>Can the spatial structure of a thermal image help fill in missing distances? I tested Marigold V2 on 357 acquisitions by varying the image while holding the LiDAR input fixed. I also compared the complete method with a baseline that uses only LiDAR. Simulated broadband input reduced AbsRel by 22.5% relative to a uniform gray image and by 18.3% relative to linear interpolation.</p>
+                <p>Can the spatial structure of a thermal image help fill in missing distances? We tested Marigold V2 on 357 acquisitions by varying the image while holding the LiDAR input fixed. We also compared the complete method with a baseline that uses only LiDAR. Simulated broadband input reduced AbsRel by 22.5% relative to a uniform gray image and by 18.3% relative to linear interpolation.</p>
               </div>
 
               <h2 class="title is-3 has-text-centered" id="results">Quantitative results</h2>
@@ -126,7 +126,7 @@
 
               <h2 class="title is-3 has-text-centered">Evaluation protocol</h2>
               <div class="content">
-                <p>I evaluated the final metric range maps on 62,366,733 valid reference pixels. The scan-motion mask excludes affected image regions. Metrics pool pixels across the test split and include the 500 points used to guide completion. Marigold V2 uses a new LoRA adapter and a global scale and shift fitted for each image using the <a href="https://arxiv.org/html/2609.08084v1#S5.SS1">paper’s test-time adaptation procedure</a>.</p>
+                <p>We evaluated the final metric range maps on 62,366,733 valid reference pixels. The scan-motion mask excludes affected image regions. Metrics pool pixels across the test split and include the 500 points used to guide completion. Marigold V2 uses a new LoRA adapter and a global scale and shift fitted for each image using the <a href="https://arxiv.org/html/2609.08084v1#S5.SS1">paper’s test-time adaptation procedure</a>.</p>
               </div>
 
               <h2 class="title is-3 has-text-centered">3. Next experiment</h2>
