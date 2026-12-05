@@ -104,9 +104,9 @@
           <h3 class="title is-5">1. Does image structure help estimate range?</h3>
           <p>We run Marigold V2 twice on each acquisition with the same 500 LiDAR inputs. One run uses the simulated broadband image, obtained by summing the hyperspectral bands. The control uses a uniform gray image. This comparison tests what the spatial structure contributes under the same adaptation procedure.</p>
           <h3 class="title is-5">2. Does Marigold V2 improve on interpolation?</h3>
-          <p>We compare broadband Marigold V2 with linear interpolation from the same 500 LiDAR points. Interpolation fills distances using the LiDAR points alone.</p>
+          <p>We compare broadband Marigold V2 with linear interpolation from the same 500 LiDAR points. Interpolation fills distances using the LiDAR points alone. This comparison tests whether Marigold V2 improves on linear interpolation.</p>
           <h3 class="title is-5">Evaluation protocol</h3>
-          <p>We evaluate the final metric range maps on all 62,366,733 valid reference pixels in the test split, including the LiDAR inputs. We exclude regions marked by the scan-motion mask and pool the metrics across valid pixels from all 357 acquisitions.</p>
+          <p>We evaluate the final metric range maps on all 62,366,733 valid reference pixels in the test split of an internal version of the DARPA Invisible Headlights Dataset, including the LiDAR inputs. We exclude regions marked by the scan-motion mask and pool the metrics across valid pixels from all 357 acquisitions.</p>
         </div>
       </section>
 
