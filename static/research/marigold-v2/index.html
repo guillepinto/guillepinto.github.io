@@ -85,9 +85,9 @@
           <h2 class="title is-3 has-text-centered">Quick preview</h2>
           <figure class="preview-video">
             <video controls playsinline loop muted preload="metadata" width="1600" height="690"
-                   poster="./images/quick-preview-poster.webp?v=scan-mask" aria-label="Depth completion along Path 19 and Path 29">
-              <source src="./images/quick-preview.mp4?v=scan-mask" type="video/mp4" />
-              <a href="./images/quick-preview.mp4?v=scan-mask">Download the preview video</a>
+                   poster="./images/quick-preview-poster.webp?v=scan-hatch" aria-label="Depth completion along Path 19 and Path 29">
+              <source src="./images/quick-preview.mp4?v=scan-hatch" type="video/mp4" />
+              <a href="./images/quick-preview.mp4?v=scan-hatch">Download the preview video</a>
             </video>
           <div class="depth-scale" aria-label="Shared linear range scale: 0 to about 160 meters">
             <span>0 m</span><img src="./images/test-range-scale.png" width="513" height="14" alt="" /><span>160 m</span>
@@ -106,7 +106,7 @@
           <h3 class="title is-5">2. Does Marigold V2 improve on interpolation?</h3>
           <p>We compare broadband Marigold V2 with linear interpolation from the same 500 LiDAR points. Interpolation fills distances using the LiDAR points alone. This comparison tests whether Marigold V2 improves on linear interpolation.</p>
           <h3 class="title is-5">Evaluation protocol</h3>
-          <p>We evaluate the final metric range maps on all 62,366,733 valid reference pixels in the test split of an internal version of the DARPA Invisible Headlights Dataset, including the LiDAR inputs. We exclude regions marked by the scan-motion mask and pool the metrics across valid pixels from all 357 acquisitions. Black strips in the video show the regions excluded by the dataset’s scan-motion mask.</p>
+          <p>We evaluate the final metric range maps on all 62,366,733 valid reference pixels in the test split of an internal version of the DARPA Invisible Headlights Dataset, including the LiDAR inputs. We exclude regions marked by the scan-motion mask and pool the metrics across valid pixels from all 357 acquisitions. Diagonal black stripes in the video mark the regions excluded by the dataset’s scan-motion mask.</p>
         </div>
       </section>
 
