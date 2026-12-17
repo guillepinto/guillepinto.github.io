@@ -28,8 +28,11 @@
             <span class="icon" aria-hidden="true">{{ if eq .icon "github" }}<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.82.09-.64.35-1.08.64-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.82c.85 0 1.71.12 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>{{ else if eq .icon "linkedin" }}<strong>in</strong>{{ else if eq .icon "x" }}𝕏{{ else }}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v6c4 3 8 3 12 0v-6M22 9v8"/></svg>{{ end }}</span>
             <span class="link-copy"><span class="link-name">{{ .name }}</span><span class="link-detail">{{ .detail }}</span></span><span class="arrow" aria-hidden="true">↗</span>
           </a>{{ end }}
+          <a class="link link-cv" href="{{ "uploads/resume.pdf" | relURL }}" target="_blank" rel="noopener">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+            <span class="link-copy"><span class="link-name">CV</span><span class="link-detail">One-page résumé</span></span><span class="arrow" aria-hidden="true">↗</span>
+          </a>
         </nav>
-        <a class="cv" href="{{ "uploads/resume.pdf" | relURL }}" download>Download CV <span aria-hidden="true">↓</span></a>
       </section>
       <aside class="reflection" aria-label="A thought for the road">
         <p class="eyebrow">A THOUGHT FOR THE ROAD</p>
